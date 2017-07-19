@@ -1,0 +1,196 @@
+How AWS Pricing Works [PDF]
+
+
+iFlix Garners 450,000 Customers in First 5 Months Using AWS
+https://www.youtube.com/watch?v=TUUiPLjRbfk
+
+
+Illumina Massively Scales its DNA Sequencing Technologies Using AWS
+https://www.youtube.com/watch?v=MJdPUws_SaQ
+
+Import Windows Server to Amazon EC2 with PowerShell [PDF]
+￼
+Infraware
+https://www.youtube.com/watch?v=G79rATY_Xak
+
+Instacart Case study
+https://aws.amazon.com/solutions/case-studies/instacart/
+
+Installing JD Edwards EnterpriseOne on Amazon RDS for Oracle [PDF]
+
+
+Internet Pioneer AOL Turns to AWS for Datacenter Migration and Innovation
+https://www.youtube.com/watch?v=NXgYwfXME1g&list=PLFC4DF7286B2419F9&index=36
+
+Jeff Lawson Talks About How AWS Powers Twilio
+https://www.youtube.com/watch?v=r0ejZ_rFoGg
+
+Jenkins on AWS [PDF]
+
+
+Kellogg’s Moves Mission-Critical SAP Apps to AWS for Better Reliability and Performance
+https://www.youtube.com/watch?v=ng2T1JwKFZs
+
+KFIT Moves to AWS to Focus on its Lifestyle App and Expands to 8 Countries
+https://www.youtube.com/watch?v=sPo0QEUMkwA&index=59&list=PLFC4DF7286B2419F9
+
+Kim Tech Ceong
+https://aws.amazon.com/solutions/case-studies/ktc/
+
+Land Transport Authority of Singapore Delivers Citizen Services Cheaper, Faster, and Secur
+https://www.youtube.com/watch?v=AEag8W8VZsI&index=66&list=PLFC4DF7286B2419F9
+
+Lululemon Case Study
+https://aws.amazon.com/solutions/case-studies/lululemon-athletica/
+
+Matillion ETL for Amazon Redshift Enables MakerBot to Become Customer Centric
+https://www.youtube.com/watch?v=yBmj8UwhWHQ&index=69&list=PLFC4DF7286B2419F9
+
+Maximizing Value with AWS [PDF]
+
+McDonald’s CTO Tom Gergets Discusses the Company’s Cloud-Enabled Digital Transformation
+https://www.youtube.com/watch?v=4FcUtjfkgB8
+
+Microservices on AWS [PDF]
+
+Migrating Applications to AWS [PDF]
+
+Migrating AWS Resources to a New AWS Region [PDF]
+
+Migrating Your Databases to Amazon Aurora [PDF]
+
+Mobilewalla Expands its AWS Portfolio, Helping to Triple Revenue in One Year While Optimiz
+https://www.youtube.com/watch?v=7wgTsgfGgok&index=61&list=PLFC4DF7286B2419F9
+
+Modernize Your Microsoft Applications Whitepaper [PDF]
+￼
+Move Amazon RDS MySQL Databases to Amazon VPC using Amazon EC2 ClassicLink and R [PDF]
+
+NDTV scales to reach digital media audience of 1 billion using AWS
+https://www.youtube.com/watch?v=VIAuHFCMYwM
+
+nearmap Trusts AWS to Store Geospatial Mapping IP
+https://www.youtube.com/watch?v=oYGPi_CvJY4
+
+Netflix Delivers Billions of Hours of Content Globally by Running on AWS
+https://www.youtube.com/watch?v=lQGHsBOZJBw
+
+Newscorp Uses AWS Support to Optimize Infrastructure
+https://www.youtube.com/watch?v=0_5jK3IzzpM
+
+Nexon Delivers Games Cost Effectively to International Audience Using AWS
+https://www.youtube.com/watch?v=r5JSychwWSc
+
+Overview of Oracle E-Business Suite on AWS [PDF]
+
+Pay as you Go [PDF]
+
+Philips-Amazon Redshift사례 (자막포함)
+https://aws.amazon.com/solutions/case-studies/philips-redshift/
+
+PocketMath Uses AWS to Process 30 Billion Auctions Daily and Keep Focus on Custo
+https://www.youtube.com/watch?v=RzQPU2SjoUc
+
+Practicing Continuous Integration and Continuous Delivery on AWS [PDF]
+
+Practo.com Supported 60x Traffic Growth Using AWS
+https://www.youtube.com/watch?v=wL-t6F7KkQQ
+
+Precision Exams Saves 30% by Moving Database to Amazon DynamoDB
+https://www.youtube.com/watch?v=82VXz_p7cj4&index=174&list=PLFC4DF7286B2419F9
+
+Prezi Case Study
+https://aws.amazon.com/solutions/case-studies/prezi/
+
+Punjab Kesari Uses AWS to Deliver Content Faster
+https://www.youtube.com/watch?v=9eSfm-zGVT4
+
+REA Group Develops Continuous Pipeline Process Using AWS
+https://www.youtube.com/watch?v=Bb70yxy6ivA
+
+Redfin Uses Amazon DynamoDB to Accelerate Lookups of Similar Listings From 2 Secs to 12 Mi
+https://www.youtube.com/watch?v=YiaPjILR9zw&list=PLFC4DF7286B2419F9&index=88
+
+Running Neo4j Graph Databases on AWS [PDF]
+
+SaaS Solutions on AWS [PDF]
+
+Samsung Electronic Printing Division Turns to AWS for New Mobile Apps Site
+https://www.youtube.com/watch?v=7_y64NA39fI&t=9s
+
+Scopely's Mobile Game Platform Scales from Zero to Millions Using AWS
+https://www.youtube.com/watch?v=pMTxm-YSgT8&feature=youtu.be
+
+SEACO Global Increases SAP Application Performance 90 Percent by Using AWS
+https://www.youtube.com/watch?v=SVCrIJ_uOD0
+
+Serverless Data Processing on AWS (Level 300) - Demo 1
+https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/Serverless+Data+Processing+on+AWS+(Level+300)+-+Demo+1.mp4
+
+Singapore Post Diversifies into E-Commerce Solutions for Asian Retailers Using A
+https://www.youtube.com/watch?v=zL2yx3V2iWo
+
+Singapore ServisHero
+https://www.youtube.com/watch?v=tEmKRwN4XzM&index=60&list=PLFC4DF7286B2419F9
+
+SKplanet
+https://www.youtube.com/watch?v=T4xA7iQU7hQ
+
+Slack at the AWS Summit San Francisco Keynote, April 2017
+https://www.youtube.com/watch?v=vdRizqgyOPE	
+
+SM Entertainment Turns to AWS to Provide Customer Services—and Run its Own Syste
+https://www.youtube.com/watch?v=oimP8Bq894A
+
+Sony DADC New Media Services Goes All-In on AWS, Migrating 20 PB of Video to the
+https://www.youtube.com/watch?v=RZuKL_l6QPo&index=21&list=PLFC4DF7286B2419F9
+
+Spokeo Supercharges Web Performance with Amazon EFS, Reducing Costs and Saving T
+https://www.youtube.com/watch?v=cpxZexZgNqM&list=PLFC4DF7286B2419F9&index=20
+
+Star TV Reduces Costs to Run Reliable Video Streaming Using AWS
+https://www.youtube.com/watch?v=KLesBCEoRSs
+
+Strategies for Migrating Oracle Databases to AWS [PDF]
+
+Suncorp Group Fosters a Culture of Innovation and Migrates Mission-Critical Apps
+https://www.youtube.com/watch?v=z1b-E1LIfeM
+
+TCO Calculator
+https://aws.amazon.com/tco-calculator/
+
+TechnologyOne Simplifies its Business and Moves Faster Using AWS
+https://www.youtube.com/watch?v=x5HYspKW4JU&list=PLFC4DF7286B2419F9&index=6
+
+Thai Web Retailer Runs Its E-Commerce Platform on AWS
+https://www.youtube.com/watch?v=P4wyp2wDlpA
+
+Tiered Pricing
+https://aws.amazon.com/s3/pricing/
+
+Toyota Tsusho Embraces AWS's Cloud Technology to Empower its Traffic Monitoring Service in
+https://www.youtube.com/watch?v=yXMFqTTwXwY&index=57&list=PLFC4DF7286B2419F9
+
+Trainline Achieves Speed of Change and Flexibility by Moving to AWS
+
+https://www.youtube.com/watch?v=hdF3r6iCGyU&list=PLFC4DF7286B2419F9&index=33
+
+Transitioning to the Next Generation Hybrid Cloud Operating Model (Level 200) - Demo 1
+https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/Transitioning+to+the+Next+Generation+Hybrid+Cloud+Operating+Model+-+Demo+1.mp4
+
+Transitioning to the Next Generation Hybrid Cloud Operating Model (Level 200) - Demo 2
+https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/Transitioning+to+the+Next+Generation+Hybrid+Cloud+Operating+Model+-+Demo+2.mp4
+
+Trusted Advisor
+https://aws.amazon.com/premiumsupport/trustedadvisor/
+
+Ubisoft on AWS - Customer Success Story
+https://www.youtube.com/watch?v=1fZHb8Ex4aQ
+
+Visenze Uses AWS to Reduce Time to Market
+https://www.youtube.com/watch?v=mUrOUdUrlE8&list=PLFC4DF7286B2419F9&index=58
+
+Your First Hour with AWS (Level 100) - Demo 1
+https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/Your+First+Hour+with+AWS+(Level+100)+-+Demo+1.mp4
+
+---End of line---
