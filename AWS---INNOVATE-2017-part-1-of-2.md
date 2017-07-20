@@ -1,4 +1,4 @@
-10 Considerations for a Cloud Procurement [PDF]
+10 Considerations for a Cloud Procurement [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/10-considerations-for-a-cloud-procurement.pdf)]
 
 3M Health Information Systems Uses AWS to Scale and Process Millions of Electronic Records
 https://www.youtube.com/watch?v=t8SqID3buMM
