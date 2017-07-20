@@ -3,6 +3,7 @@
 
 
 3M Health Information Systems Uses AWS to Scale and Process Millions of Electronic Records
+
 https://www.youtube.com/watch?v=t8SqID3buMM
 
 
@@ -10,10 +11,11 @@ Aaron Carreras of FINRA Describes How Using AWS Helps Their Developers Experimen
 https://www.youtube.com/watch?v=Rm-GZzU-oso
 
 
-Advanced Architectures for Oracle Database on Amazon EC2 [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/AWSAdvancedArchitecturesforOracleDBonEC2.pdf)]
+Advanced Architectures for Oracle Database on Amazon EC2 [PDF]
 
 
 Air Works Uses AWS to Improve Response Times by 160%
+
 https://www.youtube.com/watch?v=6954CMI821c
 
 
