@@ -1,30 +1,41 @@
 10 Considerations for a Cloud Procurement [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/10-considerations-for-a-cloud-procurement.pdf)]
 
+
 3M Health Information Systems Uses AWS to Scale and Process Millions of Electronic Records
 https://www.youtube.com/watch?v=t8SqID3buMM
+
 
 Aaron Carreras of FINRA Describes How Using AWS Helps Their Developers Experiment
 https://www.youtube.com/watch?v=Rm-GZzU-oso
 
+
 Advanced Architectures for Oracle Database on Amazon EC2 [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/AWSAdvancedArchitecturesforOracleDBonEC2.pdf)]
+
 
 Air Works Uses AWS to Improve Response Times by 160%
 https://www.youtube.com/watch?v=6954CMI821c
 
+
 Amazon Aurora Migration Handbook [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/amazon-aurora-migration-handbook.pdf)]
+
 
 Amazon Web Services: Overview of Security Processes [PDF]
 
+
 An_Overview_of_AWS_Cloud_Data_Migration_Services [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/An_Overview_of_AWS_Cloud_Data_Migration_Services.pdf)]
 ￼
+
 Apeejay Stya & Svrán Group Cuts IT Costs by 40% Using AWS
 https://www.youtube.com/watch?v=Fn9sWwi9eiI
+
 
 Artificial Intelligence on AWS (Level 300) - Demo 1
 https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/Artificial+Intelligence+on+AWS+(Level+300)+-+Demo+1.mp4
 
+
 Artificial Intelligence on AWS (Level 300) - Demo 2
 https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/Artificial+Intelligence+on+AWS+(Level+300)+-+Demo+2.mp4
+
 
 Automating Compliance for Financial Institutions (Level 200) - Demo 1
 https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/Automating+Compliance+for+Financial+Institutions+-+(Level+200)+Demo+1.mp4
@@ -32,8 +43,10 @@ https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+
 Automating Compliance for Financial Institutions (Level 200) - Demo 2
 https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/Automating+Compliance+for+Financial+Institutions+-+(Level+200)+Demo+2.mp4
 
+
 Automating Compliance for Financial Institutions (Level 200) - Demo 3
 https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/Automating+Compliance+for+Financial+Institutions+-+(Level+200)+Demo+3.mp4
+
 
 Automating Compliance for Financial Institutions (Level 200) - Demo 4
 https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/Automating+Compliance+for+Financial+Institutions+-+(Level+200)+Demo+4.mp4
@@ -45,24 +58,33 @@ AWS Certifications, Programs, Reports, and Third-Party Attestations [[PDF](https
 AWS CodeStar - Unified Interface to Accelerate your Software Delivery (Level 300) - Demo 1
 https://s3-ap-southeast-1.amazonaws.com/mktg-apac/Final+AWS+Innovate+Videos/AWS+Innovate+-+Demos/AWS+CodeStar+-+Unified+Interface+to+Accelerate+your+Software+Delivery+-+Demo+1.mp4
 
+
 AWS Cost Optimization Network [PDF]
+
 
 AWS Database Migration Service Best Practices [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/AWS_Database_Migration_Service_Best_Practices.pdf)]
 
+
 AWS Key Management Service Best Practices [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/aws-kms-best-practices.pdf)]
+
 
 AWS Key Management Service Cryptographic Details [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/KMS-Cryptographic-Details.pdf)]
 
+
 AWS Performance Efficiency Pillar [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/AWS-Performance-Efficiency-Pillar.pdf)]
+
 
 AWS re-Invent 2015 Keynote - Joe Inzerillo, EVP & CTO, MLBAM
 https://www.youtube.com/watch?v=GAmpZ2sk400
 
+
 AWS Reference Architecture - Ad Serving [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/AWS_ac_ra_adserving_06.pdf)]
+
 
 AWS Reference Architecture - Batch Processing [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/AWS_ac_ra_batch_03.pdf)]
 
 AWS Reference Architecture - Content and Media Serving [[PDF](https://github.com/navalsinghIBM/AWSInnovate2017Resources/blob/navalsinghIBM-patch-1/AWS_ac_ra_media_02.pdf)]
+
 
 AWS Reference Architecture - Disaster Recovery for Local Applications [PDF]
 
