@@ -3,7 +3,6 @@
 
 
 3M Health Information Systems Uses AWS to Scale and Process Millions of Electronic Records
-
 https://www.youtube.com/watch?v=t8SqID3buMM
 
 
@@ -15,7 +14,6 @@ Advanced Architectures for Oracle Database on Amazon EC2 [PDF]
 
 
 Air Works Uses AWS to Improve Response Times by 160%
-
 https://www.youtube.com/watch?v=6954CMI821c
 
 
